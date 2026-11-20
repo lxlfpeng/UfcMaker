@@ -1,0 +1,28 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "schema_version": 1,
+    "last_updated": "2026-11-20T22:21:03+08:00",
+    "last_updated_ts": 1795184463,
+    "generator": "UfcMaker",
+    "spiders_run": [
+      "upcoming",
+      "eventpass",
+      "ranking",
+      "ufccn_news"
+    ],
+    "athlete_count": 3294,
+    "pass_event_count": 805,
+    "upcoming_event_count": 8,
+    "ranking_count": 206,
+    "db_md5": "6d51e6acc77ae5311d7a95b7a4ad375a",
+    "db_size": 8245248,
+    "db_zip_md5": "f1dcf2ef97d50415b91cd79a8465f8fa",
+    "db_zip_size": 1869528,
+    "_db_data_version": 1,
+    "_coming_hash": "e4a0400c294fa23ba9d2f3c454811764",
+    "_ranking_hash": "b5143a216f04f79a8efff59d9bc50f5c"
+  },
+  "timestamp": 1795184463182
+}
