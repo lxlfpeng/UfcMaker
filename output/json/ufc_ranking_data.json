@@ -14,8 +14,8 @@
 ,{"name": "Alexandre Pantoja", "page": "https://www.ufc.com/athlete/alexandre-pantoja", "rank_name": "Men's Pound-for-Pound", "rank": 14}
 ,{"name": "Carlos Ulberg", "page": "https://www.ufc.com/athlete/carlos-ulberg", "rank_name": "Men's Pound-for-Pound", "rank": 15}
 ,{"name": "Joshua Van", "page": "https://www.ufc.com/athlete/joshua-van", "rank_name": "Flyweight", "rank": 0}
-,{"name": "Alexandre Pantoja", "page": "https://www.ufc.com/athlete/alexandre-pantoja", "rank_name": "Flyweight", "rank": 1}
 ,{"name": "Manel Kape", "page": "https://www.ufc.com/athlete/manel-kape", "rank_name": "Flyweight", "rank": 1}
+,{"name": "Alexandre Pantoja", "page": "https://www.ufc.com/athlete/alexandre-pantoja", "rank_name": "Flyweight", "rank": 1}
 ,{"name": "Brandon Royval", "page": "https://www.ufc.com/athlete/brandon-royval", "rank_name": "Flyweight", "rank": 3}
 ,{"name": "Tatsuro Taira", "page": "https://www.ufc.com/athlete/tatsuro-taira", "rank_name": "Flyweight", "rank": 4}
 ,{"name": "Kyoji Horiguchi", "page": "https://www.ufc.com/athlete/kyoji-horiguchi", "rank_name": "Flyweight", "rank": 5}
@@ -41,13 +41,13 @@
 ,{"name": "Aiemann Zahabi", "page": "https://www.ufc.com/athlete/aiemann-zahabi", "rank_name": "Bantamweight", "rank": 9}
 ,{"name": "Raul Rosas Jr.", "page": "https://www.ufc.com/athlete/raul-rosas-jr", "rank_name": "Bantamweight", "rank": 10}
 ,{"name": "Marlon Vera", "page": "https://www.ufc.com/athlete/marlon-vera", "rank_name": "Bantamweight", "rank": 11}
-,{"name": "Deiveson Figueiredo", "page": "https://www.ufc.com/athlete/deiveson-figueiredo", "rank_name": "Bantamweight", "rank": 12}
 ,{"name": "Marcus McGhee", "page": "https://www.ufc.com/athlete/marcus-mcghee", "rank_name": "Bantamweight", "rank": 12}
+,{"name": "Deiveson Figueiredo", "page": "https://www.ufc.com/athlete/deiveson-figueiredo", "rank_name": "Bantamweight", "rank": 12}
 ,{"name": "Raoni Barcelos", "page": "https://www.ufc.com/athlete/raoni-barcelos", "rank_name": "Bantamweight", "rank": 14}
 ,{"name": "Bryce Mitchell", "page": "https://www.ufc.com/athlete/bryce-mitchell", "rank_name": "Bantamweight", "rank": 15}
 ,{"name": "Alexander Volkanovski", "page": "https://www.ufc.com/athlete/alexander-volkanovski", "rank_name": "Featherweight", "rank": 0}
-,{"name": "Diego Lopes", "page": "https://www.ufc.com/athlete/diego-lopes", "rank_name": "Featherweight", "rank": 1}
 ,{"name": "Movsar Evloev", "page": "https://www.ufc.com/athlete/movsar-evloev", "rank_name": "Featherweight", "rank": 1}
+,{"name": "Diego Lopes", "page": "https://www.ufc.com/athlete/diego-lopes", "rank_name": "Featherweight", "rank": 1}
 ,{"name": "Lerone Murphy", "page": "https://www.ufc.com/athlete/lerone-murphy", "rank_name": "Featherweight", "rank": 3}
 ,{"name": "Jean Silva", "page": "https://www.ufc.com/athlete/jean-silva", "rank_name": "Featherweight", "rank": 4}
 ,{"name": "Kevin Vallejos", "page": "https://www.ufc.com/athlete/kevin-vallejos", "rank_name": "Featherweight", "rank": 5}
@@ -204,4 +204,4 @@
 ,{"name": "Nora Cornolle", "page": "https://www.ufc.com/athlete/nora-cornolle", "rank_name": "Women's Bantamweight", "rank": 13}
 ,{"name": "Alice Pereira", "page": "https://www.ufc.com/athlete/alice-pereira", "rank_name": "Women's Bantamweight", "rank": 14}
 ,{"name": "Chelsea Chandler", "page": "https://www.ufc.com/athlete/chelsea-chandler", "rank_name": "Women's Bantamweight", "rank": 15}
-],"timestamp":1796664708173}
+],"timestamp":1796749791862}
