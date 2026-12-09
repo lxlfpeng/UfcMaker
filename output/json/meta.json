@@ -3,26 +3,27 @@
   "msg": "success",
   "data": {
     "schema_version": 1,
-    "last_updated": "2026-12-09T01:09:56+08:00",
-    "last_updated_ts": 1796749796,
+    "last_updated": "2026-12-10T03:32:19+08:00",
+    "last_updated_ts": 1796844739,
     "generator": "UfcMaker",
     "spiders_run": [
+      "athlete",
       "upcoming",
       "eventpass",
       "ranking",
       "ufccn_news"
     ],
-    "athlete_count": 3298,
+    "athlete_count": 3301,
     "pass_event_count": 809,
     "upcoming_event_count": 8,
     "ranking_count": 206,
-    "db_md5": "e7666516cfdd6c6a0cd7bc6ab4958035",
-    "db_size": 8339456,
-    "db_zip_md5": "be0ee326ddc85069fd9b009c2a152a78",
-    "db_zip_size": 1878816,
+    "db_md5": "691f3676f1eca7d581c1ec8d48cb54eb",
+    "db_size": 8380416,
+    "db_zip_md5": "946cd1b10592c3bc5204a22c9effe6f0",
+    "db_zip_size": 1881430,
     "_db_data_version": 1,
-    "_coming_hash": "639f360f7c19bdbe9c81b7d73819da9f",
-    "_ranking_hash": "391d65f5f5663791354e3a2468860086"
+    "_coming_hash": "5c7ef8591f5ac230896576c7d47235ab",
+    "_ranking_hash": "68dac548cdf9d8e5c3bb017d20f78ef2"
   },
-  "timestamp": 1796749796443
+  "timestamp": 1796844739867
 }
