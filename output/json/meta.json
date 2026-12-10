@@ -3,11 +3,10 @@
   "msg": "success",
   "data": {
     "schema_version": 1,
-    "last_updated": "2026-12-10T03:32:19+08:00",
-    "last_updated_ts": 1796844739,
+    "last_updated": "2026-12-11T05:19:41+08:00",
+    "last_updated_ts": 1796937581,
     "generator": "UfcMaker",
     "spiders_run": [
-      "athlete",
       "upcoming",
       "eventpass",
       "ranking",
@@ -22,8 +21,8 @@
     "db_zip_md5": "946cd1b10592c3bc5204a22c9effe6f0",
     "db_zip_size": 1881430,
     "_db_data_version": 1,
-    "_coming_hash": "5c7ef8591f5ac230896576c7d47235ab",
+    "_coming_hash": "ce6a3d09d2c3286d7ac1a44db312b810",
     "_ranking_hash": "68dac548cdf9d8e5c3bb017d20f78ef2"
   },
-  "timestamp": 1796844739867
+  "timestamp": 1796937581663
 }
