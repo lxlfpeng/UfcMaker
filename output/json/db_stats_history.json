@@ -3,7 +3,7 @@
   "msg": "success",
   "data": {
     "schema_version": 3,
-    "entry_count": 27,
+    "entry_count": 28,
     "entries": [
       {
         "ts": 1790393247,
@@ -1336,8 +1336,57 @@
         "external": {
           "upcoming_event_count": 8
         }
+      },
+      {
+        "ts": 1797193249,
+        "date": "2026-12-14",
+        "tables": {
+          "player": 3301,
+          "pass_event": 810,
+          "pass_card": 9147
+        },
+        "coverage": {
+          "player": {
+            "birthdate": 3190,
+            "birthdate_full": 2919,
+            "country": 3225,
+            "status": 3236,
+            "history": 1080,
+            "history_cn": 763,
+            "wins_stats": 1447,
+            "wins_stats_cn": 1447
+          },
+          "pass_event": {
+            "banner": 488,
+            "prelims_time": 416,
+            "early_time": 199,
+            "all_times": 189
+          },
+          "pass_card": {
+            "both_results": 9147,
+            "odds": 3371,
+            "division": 8879
+          }
+        },
+        "quality": {
+          "shell_rows": 0,
+          "poison_end_time": 0,
+          "orphan_card_sides": 0,
+          "events_without_card": 0,
+          "cards_without_event": 0,
+          "referenced_players": 2819,
+          "distinct_fight_pages": 810,
+          "future_events": 0,
+          "earliest_event_ts": 753141600,
+          "latest_event_ts": 1797127200,
+          "duplicate_players": 9,
+          "missing_dimensions": []
+        },
+        "external": {
+          "upcoming_event_count": 8
+        }
       }
     ]
   },
-  "timestamp": 1796844741482
+  "timestamp": 1797193252282
 }
