@@ -3,8 +3,8 @@
   "msg": "success",
   "data": {
     "schema_version": 1,
-    "last_updated": "2026-12-18T19:36:52+08:00",
-    "last_updated_ts": 1797593812,
+    "last_updated": "2026-12-19T18:59:31+08:00",
+    "last_updated_ts": 1797677971,
     "generator": "UfcMaker",
     "spiders_run": [
       "upcoming",
@@ -21,8 +21,8 @@
     "db_zip_md5": "1fc06dd31ffabbd0801cf95ae5db7d32",
     "db_zip_size": 1878893,
     "_db_data_version": 1,
-    "_coming_hash": "7efe4d8e5245dbd598963278bba6fd05",
-    "_ranking_hash": "b3f629fe054a9fbf17f347752732a8ce"
+    "_coming_hash": "7f609a17428bd880681a0fa20aab673a",
+    "_ranking_hash": "ad3c571759457c1793a248b447312f1d"
   },
-  "timestamp": 1797593812163
+  "timestamp": 1797677971709
 }
